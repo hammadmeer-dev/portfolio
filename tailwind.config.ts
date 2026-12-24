@@ -9,8 +9,11 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        ink: "var(--ink)",
+        paper: "var(--paper)",
+        lime: "var(--lime)",
+        blue: "var(--blue)",
+        orange: "var(--orange)",
       },
     },
   },

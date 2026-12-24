@@ -25,22 +25,37 @@ export const services = [
 
 export type ServiceId = (typeof services)[number]["id"];
 
+// 29 tools plus the counter tile fill the 6 by 5 grid.
 export const tools: { name: string; src: string; dark?: boolean }[] = [
   { name: "HTML", src: "/html.png" },
   { name: "CSS", src: "/css.png" },
   { name: "JavaScript", src: "/js.png" },
   { name: "TypeScript", src: "/ts.png" },
+  { name: "PHP", src: "/tools/php.svg" },
   { name: "React", src: "/react.png" },
   { name: "Next.js", src: "/next.png", dark: true },
   { name: "Redux Toolkit", src: "/redux.png" },
   { name: "Tailwind CSS", src: "/tailwind.png" },
   { name: "Material UI", src: "/mui.png" },
   { name: "Framer Motion", src: "/framer.png" },
+  { name: "Vite", src: "/tools/vite.svg" },
   { name: "Node.js", src: "/node-js.png" },
   { name: "Express", src: "/express.png", dark: true },
+  { name: "WordPress", src: "/tools/wordpress.svg" },
   { name: "MongoDB", src: "/mongodb.png" },
-  { name: "Firebase", src: "/Firebase.png" },
   { name: "MySQL", src: "/mysql.png" },
+  { name: "Supabase", src: "/tools/supabase.svg" },
+  { name: "Firebase", src: "/Firebase.png" },
+  { name: "Git", src: "/tools/git.svg" },
+  { name: "GitHub", src: "/tools/github.svg" },
+  { name: "Docker", src: "/tools/docker.svg" },
+  { name: "AWS", src: "/tools/aws.svg" },
+  { name: "Netlify", src: "/tools/netlify.svg" },
+  { name: "Vercel", src: "/tools/vercel.svg" },
+  { name: "Railway", src: "/tools/railway.svg" },
+  { name: "Postman", src: "/tools/postman.svg" },
+  { name: "Stripe", src: "/tools/stripe.svg" },
+  { name: "Cloudinary", src: "/tools/cloudinary.svg" },
 ];
 
 export const jobs = [

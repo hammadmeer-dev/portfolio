@@ -175,16 +175,16 @@ dt { font-weight: 700; }
 .stack { background: var(--lime); }
 .motion .stack { height: 260vh; }
 .stack .pin { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4vw; align-items: center; padding: 88px var(--gutter) 40px; }
-.stack h2 { font-size: clamp(42px, 6.3vw, 108px); }
+.stack h2 { font-size: clamp(38px, 5.5vw, 104px); }
 .stack-text p { margin-top: 1.4em; font-size: clamp(18px, 1.6vw, 24px); max-width: 20em; }
-.grid { --gap: clamp(6px, 0.9vw, 14px); display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gap); width: min(44vw, 80vh); }
-.grid li { aspect-ratio: 1; min-width: 0; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8%; font-size: 14px; font-weight: 600; line-height: 1.1; text-align: center; }
+.grid { --gap: clamp(6px, 0.9vw, 14px); display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--gap); width: min(47vw, 92vh); }
+.grid li { aspect-ratio: 1; min-width: 0; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8%; font-size: clamp(11px, 0.92vw, 14px); font-weight: 600; line-height: 1.1; text-align: center; }
 .grid img { width: 46%; height: 46%; object-fit: contain; }
 .grid .dark { background: var(--ink); color: #fff; }
 .grid .hub { background: var(--ink); color: #fff; gap: 0; z-index: 1; font-size: clamp(14px, 1.2vw, 18px); }
-.hub b { font-size: clamp(30px, 4.6vw, 72px); font-weight: 800; font-stretch: 112%; line-height: 1; letter-spacing: -0.04em; }
+.hub b { font-size: clamp(26px, min(3.6vw, 7vh), 64px); font-weight: 800; font-stretch: 112%; line-height: 1; letter-spacing: -0.04em; }
 .motion .grid li:not(.hub) {
-  --k: clamp(0, (var(--p, 0) * 21 - var(--i)) / 3, 1);
+  --k: clamp(0, (var(--p, 0) * 37 - var(--i)) / 3, 1);
   transform: translate(calc(var(--x) * (1 - var(--k)) * (100% + var(--gap))), calc(var(--y) * (1 - var(--k)) * (100% + var(--gap)))) rotate(calc((1 - var(--k)) * var(--x) * 30deg));
 }
 
@@ -244,7 +244,9 @@ footer a { margin-left: auto; white-space: nowrap; font-weight: 600; }
   .stack .pin { grid-template-columns: 1fr; align-content: center; gap: 32px; padding: 72px var(--gutter) 24px; }
   .stack h2 { font-size: min(13vw, 84px); }
   .stack-text p { margin-top: 0.8em; }
-  .grid { width: min(100%, 54vh); }
+  .grid { width: min(100%, 62vh); }
+  .hub b { font-size: min(7vw, 40px); }
+  .grid .hub { font-size: 12px; }
   .grid span { display: none; }
   .grid img { width: 60%; height: 60%; }
   .work-title { padding: 120px var(--gutter) 80px; }

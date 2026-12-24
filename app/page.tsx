@@ -4,8 +4,8 @@ import ServiceArt from "@/components/ServiceArt";
 import Typed from "@/components/Typed";
 import { jobs, person, projects, services, socials, tools } from "@/content/site";
 
-const COLS = 4;
-const HUB = 5; // the counter's place in the 4 by 4 grid
+const COLS = 6;
+const HUB = 14; // the counter's place in the 6 by 5 grid
 
 export default function Home() {
   return (
@@ -82,7 +82,7 @@ export default function Home() {
         <div className="pin">
           <div className="stack-text">
             <Typed lines={["One stack,", "many tools"]} color="ink" />
-            <p>The languages, frameworks and databases I build with.</p>
+            <p>The languages, frameworks, databases and platforms I build with.</p>
           </div>
           <ul className="grid">
             <li className="hub" style={{ gridColumn: (HUB % COLS) + 1, gridRow: Math.floor(HUB / COLS) + 1 }}>

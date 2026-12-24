@@ -58,14 +58,16 @@ export const jobs = [
   },
 ];
 
+// Thumbnails are placeholder drawings. To use your own, replace the files in
+// public/thumbs (1440 x 686 pixels) and update the alt text here.
 export const projects = [
   {
     title: "Traveler",
     tone: "blue",
     text: "A social network for people who travel. They share trips, follow each other, and get AI travel suggestions and live updates.",
     stack: "React, Redux Toolkit, Tailwind CSS, Node.js, Express, MongoDB, JWT",
-    src: "/traveler-home.jpg",
-    alt: "Traveler home page with an illustrated lakeside town and mountains",
+    src: "/thumbs/traveler.png",
+    alt: "Illustration of Traveler: a route over mountains beside a shared trip post",
     href: "https://truetraveler.netlify.app/",
     action: "Visit Traveler",
   },
@@ -74,8 +76,8 @@ export const projects = [
     tone: "orange",
     text: "A free, open-source resume builder. Pick a template, watch the page update as you type, and export a PDF that hiring software can read.",
     stack: "Next.js, full stack",
-    src: "/craftkit-home.jpg",
-    alt: "Craftkit home page with the heading Craft Your Perfect Resume, Instantly",
+    src: "/thumbs/craftkit.png",
+    alt: "Illustration of Craftkit: a form on the left filling in a resume on the right",
     href: "https://craftkit.netlify.app/",
     action: "Visit Craftkit",
   },
@@ -84,8 +86,8 @@ export const projects = [
     tone: "ink",
     text: "An online store for groceries and fast food, with product filters, a cart, secure sign-in and Stripe checkout in test mode.",
     stack: "React, Redux Toolkit, Tailwind CSS, Node.js, Express, MongoDB, Stripe",
-    src: "/Foodie.png",
-    alt: "Foodie home page with dried fruit, pizza and chips offers",
+    src: "/thumbs/foodie.png",
+    alt: "Illustration of Foodie: a grid of groceries beside a shopping cart",
     href: "https://github.com/hammadm1r/Foodie-App",
     action: "View the code",
   },

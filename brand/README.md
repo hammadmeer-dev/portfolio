@@ -1,6 +1,6 @@
 # Hammad Meer: brand files
 
-A falcon seen from above, folded along its spine into two halves: the front and the back, neither of which flies alone. It draws on the shaheen, the falcon Iqbal of Sialkot used as an image of self-reliance.
+A portrait mark drawn over Hammad's own photograph, reduced to flat shapes: swept hair, strong brows, full beard, open collar. The name is custom drawn from straight stems and circle arcs.
 
 ## Which file to use
 
@@ -8,31 +8,32 @@ A falcon seen from above, folded along its spine into two halves: the front and 
 | --- | --- |
 | Default logo | `svg/logo-primary-on-light.svg`, `svg/logo-primary-on-dark.svg` |
 | Site header, email signature | `svg/logo-horizontal-*.svg` |
-| Avatar, app icon | `png/avatar-ember.png` (also garnet, chalk) |
-| LinkedIn banner | `png/linkedin-banner.png` |
+| Profile picture | `png/avatar-marigold.png` (also coral, mint) |
+| Portrait alone | `svg/portrait-*.svg` |
 | Name only | `svg/wordmark-*.svg` |
-| One colour | `*-garnet`, `*-black`, `*-white` (the spine opens into a gap) |
-| Browser tab, home screen | `favicon/` |
+| LinkedIn banner | `png/linkedin-banner.png` |
+| One colour | `*-one-colour-forest`, `-black`, `-white` |
+| 64 px and below | `svg/portrait-small.svg`, `favicon/` |
 
-`on-light`, `on-dark` and `on-ember` name the background the file is for. PNGs are transparent, except the avatars, banner and favicons.
+PNGs are transparent, except the avatars, banner and touch icon.
 
 ## Colour
 
 | Name | Hex | Role |
 | --- | --- | --- |
-| Ember | `#F04426` | Lit wing, main brand colour |
-| Garnet | `#340912` | Shadow wing, text, dark backgrounds |
-| Blush | `#F7C9BD` | Shadow wing on dark backgrounds |
-| Chalk | `#F6F1EF` | Light background |
+| Marigold | `#FFC94D` | Main brand colour, portrait background |
+| Forest | `#0F4A3C` | Hair, jacket, text, dark backgrounds |
+| Coral | `#FF8A6B` | Alternative portrait background |
+| Mint | `#BFE0CF` | Alternative portrait background, documents |
+| Cream | `#FBF4EA` | Pages |
 
-Secondary text is `#7A4A52`. Do not set small Ember text on Chalk; the contrast is too low.
+Portrait only: skin `#F6C09C`, hair strands `#2E7D66`. Do not set Marigold text on Cream or white.
 
 ## Type
 
-Gloock for the name and headlines, Figtree (400, 500, 600) for everything else. Both are free on Google Fonts. The logo files are outlined and slightly strengthened, so use them rather than retyping the name.
+Outfit (400, 500, 600), free on Google Fonts, for everything except the name. Use the files for the name; never retype it.
 
 ## Rules
 
-- Clear space: a quarter of the symbol's height on every side.
-- Use the symbol alone when the full logo would be under about 20 px tall.
-- The bird always climbs to the upper right. Do not rotate, flip, outline or add effects.
+- Clear space: a quarter of the portrait's height on every side.
+- Do not flip, tilt, outline, recolour the face, or add effects.

@@ -1,39 +1,37 @@
 # Hammad Meer: brand files
 
-A portrait mark drawn over Hammad's own photograph, reduced to flat shapes: swept hair, strong brows, full beard, open collar. The name is custom drawn from straight stems and circle arcs.
+The mark is one square with two matching cuts. A complete H (Hammad) and a complete M (Meer) both fit inside it.
 
 ## Which file to use
 
 | Use | File |
 | --- | --- |
-| Default logo | `svg/logo-primary-on-light.svg`, `svg/logo-primary-on-dark.svg` |
+| Default logo | `svg/logo-primary-ink.svg`; on dark, `svg/logo-primary-lime-white.svg` |
 | Site header, email signature | `svg/logo-horizontal-*.svg` |
-| Profile picture | `png/avatar-marigold.png` (also coral, mint) |
-| Portrait alone | `svg/portrait-*.svg` |
+| Mark alone | `svg/mark-*.svg` |
 | Name only | `svg/wordmark-*.svg` |
+| Profile picture | `png/avatar-black.png` (also paper, blue, orange) |
 | LinkedIn banner | `png/linkedin-banner.png` |
-| One colour | `*-one-colour-forest`, `-black`, `-white` |
-| 64 px and below | `svg/portrait-small.svg`, `favicon/` |
+| Print in one colour | `*-black`, `*-white` |
+| Browser tab | `favicon/` |
 
-PNGs are transparent, except the avatars, banner and touch icon.
+PNGs are transparent, except the avatars, banner and icons.
 
 ## Colour
 
-| Name | Hex | Role |
+| Name | Hex | Pair with |
 | --- | --- | --- |
-| Marigold | `#FFC94D` | Main brand colour, portrait background |
-| Forest | `#0F4A3C` | Hair, jacket, text, dark backgrounds |
-| Coral | `#FF8A6B` | Alternative portrait background |
-| Mint | `#BFE0CF` | Alternative portrait background, documents |
-| Cream | `#FBF4EA` | Pages |
-
-Portrait only: skin `#F6C09C`, hair strands `#2E7D66`. Do not set Marigold text on Cream or white.
+| Ink | `#0F0F13` | Paper, Lime, Orange |
+| Paper | `#F4F5F0` | Ink, Blue |
+| Lime | `#C7FF3C` | Ink only |
+| Blue | `#2B2BFF` | White, Paper |
+| Orange | `#FF5A20` | Ink only |
 
 ## Type
 
-Outfit (400, 500, 600), free on Google Fonts, for everything except the name. Use the files for the name; never retype it.
+Archivo, free on Google Fonts. Headings: ExtraBold (800) at 112% width. Text: 400 to 600 at normal width.
 
 ## Rules
 
-- Clear space: a quarter of the portrait's height on every side.
-- Do not flip, tilt, outline, recolour the face, or add effects.
+- Clear space: at least the width of one post (70/240 of the mark's height) on every side.
+- One flat colour per mark. No gradients, outlines, shadows, rounding, stretching or rotation.

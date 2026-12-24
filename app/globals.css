@@ -85,8 +85,9 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 .block { width: min(35vw, 66vh); aspect-ratio: 1; }
 .block-in { position: relative; width: 100%; height: 100%; background: var(--ink); }
 .cut { position: absolute; left: 29.1667%; width: 41.6667%; color: var(--paper); }
-.cut.top { top: -28.75%; }
-.cut.bottom { bottom: -28.75%; }
+/* Keep only the half inside the block, plus 1px so no edge line shows. */
+.cut.top { top: -28.75%; clip-path: inset(calc(50% - 1px) 0 0 0); }
+.cut.bottom { bottom: -28.75%; clip-path: inset(0 0 calc(50% - 1px) 0); }
 .motion .block { transform: translate(calc(var(--dx, 0px) * var(--z)), calc(var(--dy, 0px) * var(--z))) scale(calc(1 + (var(--zoom, 5) - 1) * var(--z) * var(--z))); }
 .motion .hero { --z: clamp(0, (var(--p, 0) - 0.06) / 0.64, 1); }
 .motion .hero-text { opacity: calc(1 - var(--p, 0) * 4.5); transform: translateX(calc(var(--p, 0) * -30vw)); }
@@ -230,7 +231,7 @@ footer a { margin-left: auto; white-space: nowrap; font-weight: 600; }
   .hero h1 { font-size: min(18.5vw, 13vh); }
   .lead { margin-top: 1em; }
   .actions { margin-top: 18px; }
-  .block { width: min(64vw, 36vh, calc(100vh - 450px)); min-width: 120px; justify-self: end; }
+  .block { width: min(64vw, 36vh, calc(100vh - 482px)); min-width: 120px; justify-self: end; }
   .services .pin { padding-top: 76px; }
   .services li { grid-template-columns: 1fr; gap: 28px; }
   .motion .services li { inset: 124px var(--gutter) 72px; align-content: center; }
